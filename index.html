@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Skincare</title>
+    <!--link css-->
+    <link rel="stylesheet" href="./skincare.css">
+</head>
+<style>
+       .homepage {
+    width: 78%;
+  height: 500px;
+  margin: 10px 10px;
+  padding: 2% 10%;
+  background-image: url(image/pro.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative; /*  បន្ថែម */
+  overflow: hidden;   /* បន្ថែម */
+}
+
+/*  Overlay លើ bg image */
+main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.4); /* ស្រអាប់ white */
+  /* ឬ blur */
+  backdrop-filter: blur(2px); /* blur បន្តិច */
+}
+
+/*  content នៅលើ overlay if don't add it the font also blur*/
+main * {
+  position: relative;
+  z-index: 1;
+}
+.text-box{
+    width: 80%;
+    color: black;
+    position: absolute;
+    top: 25%;
+    left: 10%;
+    transform: translate(-50%-50%);
+    text-align: center;
+}
+.text-box h1{
+    font-size: 62px;
+}
+.text-box p{
+    margin: 10px 0 40px ;
+    font-size: 1.1rem;
+    color: #282624;
+    margin-bottom: 32px;
+    max-width: 90%;
+    line-height: 1.5;
+}
+.shop-buttom{
+    background-color:rgb(235, 156, 169);
+    border: none;
+    padding: 14px 32px;/*updown leftright*/
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 4px 10px rgba(203, 158, 114, 0.2);
+    font-family: inherit;
+}
+.shop-buttom:hover{
+    background-color: #e87fca;
+    transform: translateY(-2px);
+}
+.shop-buttom a{
+    text-decoration: none;
+}
+.buttom-font{
+    color: aliceblue;
+}
+@media(max-width: 480px){
+    main{
+        height: 500px;
+    }
+    main .shop-buttom{
+        width: 50px;
+    }
+    main .shop-buttom a{
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+</style>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="image/logo..png"></a>
+            <div class="nav-link">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main class="homepage">
+        <div class="text-box">
+            <h1>Besoma</h1>
+            <p>Besoma Beauty (founded by Channimol Kea) is a popular, Cambodian-American skincare line researched and manufactured in the USA.</p>
+                <button class="shop-buttom"><a class="buttom-font" href="shop.html">Shop Here</a></button>
+        </div>
+    </main>
+    <footer>
+    <div class="footer-left">
+        <p class="Besoma">BESOMA</p>
+        <p>Facebook TikTok Instagram Telegram</p>
+    </div>
+    <div class="footer-right">
+        <p>contact: 085 543 930</p>
+        <p>by: vathanak@gmail.com</p>
+    </div>
+</footer>
+</body>
+
+</html>

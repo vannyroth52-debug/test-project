@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: #f6f0f4;
+}
+nav{
+    
+    display: flex;
+    align-items: center; 
+    padding: 2% 6%;
+    /* = padding-top/bottom: 2% */
+    /* = padding-left/right: 6% */
+    justify-content: space-between;
+    gap: 10px;
+}
+nav img{
+    width: 150px;
+    object-fit: cover;
+}
+.nav-link ul{
+ list-style: none;  /* លុប bullet • */
+  padding: 0;
+  margin: 0;
+  display: flex;     /* ធ្វើឱ្យ links នៅជួរផ្តេក */
+  gap: 20px;
+}
+.nav-link ul li a{
+    display: flex;
+    color: #e01893;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.nav-link ul li a:hover{
+    color: rgb(220, 186, 207);
+    text-decoration: solid rgb(185, 6, 150) underline;
+}
+/*main*/
+ 
+/*footer*/
+footer{
+    display: block;
+    background-color: #3d3a38;   /* deep warm dark */
+    border-top: none;
+    padding: 48px 0 36px;
+    text-align: center;
+    color: #cbc3bc;
+    font-size: 0.85rem;
+    margin-top: 20px;
+}
+footer {
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+.Besoma{
+    font-size: 50px;
+}
+.footer-left {
+    text-align: left;
+}
+.footer-right {
+    font-size: 20px;
+    text-align: right;
+}
+
+/* PHONE (max 480px)*/
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  nav img{
+    width: 50px;
+    object-fit: cover;
+  }
+  .nav-link ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .nav-link ul li a{
+    font-size: 15px;
+  }
+  main {
+    width: 100%;
+    height: auto;
+    padding: 5% 5%;
+  }
+  main h1 {
+    font-size: 24px;
+  }
+  main p {
+    font-size: 12px;
+  }
+  
+}
+
+/*TABLET (max 768px)*/
+@media (max-width: 768px) {
+  nav {
+    padding: 3% 4%;
+  }
+  .nav-link ul {
+    gap: 10px;
+  }
+  nav ul li a{
+        font-size: 50px;
+    }
+  main {
+    width: 95%;
+    padding: 3% 5%;
+    height: auto;
+  }
+  main h1 {
+    font-size: 28px;
+  }
+}
+
+/*LAPTOP (max 1024px)*/
+@media (max-width: 1024px) {
+  nav {
+    padding: 2% 5%;
+  }
+  nav ul li a{
+        font-size: 50px;
+    }
+  main {
+    width: 90%;
+    padding: 2% 8%;
+  }
+}
+
+/*DESKTOP (min 1200px)*/
+@media (min-width: 1200px) {
+    nav ul li a{
+        font-size: 50px;
+    }
+  main {
+    width: 85%;
+    padding: 2% 10%;
+    height: 500px;
+  }
+  main h1 {
+    font-size: 48px;
+  }
+
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Skincare</title>
+    <!--link css-->
+    <link rel="stylesheet" href="./skincare.css">
+</head>
+<style>
+    .shoppage{
+        background-color: lightpink;
+        height: auto;
+    }
+    .top{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 48px;
+        background-color: #fff;
+    }
+    .top h1{
+        color: #2e2a28;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+    }
+    .top h2{
+        color: #2e2a28;
+        font-size: 10px;
+    }
+    .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /*used to create a responsive css grid*/
+            gap: 10px;
+            max-width: 1200px;
+            margin: 10px 20px ;
+            
+        }
+    .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px 20px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid #f0e7df;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            overflow: hidden;/*prevent image overflow*/
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(203, 158, 114, 0.15);
+        }
+
+        .product-img {
+            background: #fef7f0;
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            font-size: 1.4rem;
+            color: #2e2a28;
+            margin-bottom: 8px;
+        }
+
+        .product-desc {
+            color: #8b7a6b;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #cb9e72;
+            margin: 12px 0;
+            display: block;
+        }
+
+        .buy-now {
+            background: transparent;
+            border: 2px solid #cb9e72;
+            color: #cb9e72;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            font-size: 1rem;
+        }
+
+        .buy-now:hover {
+            background: #cb9e72;
+            color: white;
+        }
+
+</style>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="image/logo..png"></a>
+            <div class="nav-link">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main class="shoppage">
+        <div class="top">
+            <h1>BESOMA</h1>
+            <h2>Glow Goddes Faves Use with <span style="color:palevioletred;">CONFIDENT</span></h2><br>
+            
+        </div>
+
+        <div class="products-grid">
+             <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/cleansingBalm.jpg" alt="Product">
+                    </div>
+                    <h3>Collogen Cleansing balm</h3>
+                    <div class="product-desc">stabilize sebum, and protect the skin barrier</div>
+                    <span class="price">$35</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/serum.jpg" alt="Product">
+                    </div>
+                    <h3>Hydrating Serum Cleanser</h3>
+                    <div class="product-desc">moisture and glow</div>
+                    <span class="price">$35</span>
+                    <button class="buy-now">buy-now</button>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/phaPads.jpg" alt="Product">
+                    </div>
+                    <h3>PHA Gentle Pads</h3>
+                    <div class="product-desc">to gently clear away dead skin cells and minimize pores</div>
+                    <span class="price">$44</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/spf40.jpg" alt="Product">
+                    </div>
+                    <h3>Mineral Beauty Sunscreen Spf40</h3>
+                    <div class="product-desc">lightweight, oil-free, non-greasy texture designed to prevent clogged pores</div>
+                    <span class="price">$45</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/cicaGlow.jpg" alt="Product">
+                    </div>
+                    <h3>Cica Glow Mist</h3>
+                    <div class="product-desc">a versatile, multi-purpose facial spray designed to hydrate, soothe, and prime the skin</div>
+                    <span class="price">$48</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 6 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/moistueizer.jpg" alt="Product">
+                    </div>
+                    <h3>Good Barrier Moisturizer</h3>
+                    <div class="product-desc">brighten, protect, strengthen, calm, sooth and improve skin barrier</div>
+                    <span class="price">$39</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 7 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/cushion.jpg" alt="Product">
+                    </div>
+                    <h3>Glow Cushion SPF50 PA+++</h3>
+                    <div class="product-desc"> cover acne scars, dark spots and imperfections</div>
+                    <span class="price">$25</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+                <!-- Product Card 8 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="./image/mask.jpg" alt="Product">
+                    </div>
+                    <h3>EGF Glow mask</h3>
+                    <div class="product-desc">keep skin hydrated, well balaced, and healthy(10 sheets)</div>
+                    <span class="price">$45</span>
+                    <button class="buy-now">buy now</button>
+                </div>
+        </div>
+    </main>
+    <footer>
+    <div class="footer-left">
+        <p class="Besoma">BESOMA</p>
+        <p>Facebook TikTok Instagram Telegram</p>
+    </div>
+    <div class="footer-right">
+        <p>contact: 085 543 930</p>
+        <p>by: vathanak@gmail.com</p>
+    </div>
+</footer>
+</body>
+
+</html>
